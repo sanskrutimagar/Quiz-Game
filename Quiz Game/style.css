@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+#outer-box {
+    background-color: rgb(178, 136, 217);
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+#timer {
+    text-align: right;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#q-box {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#a-box button {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+#next {
+    float: right;
+    margin-top: 10px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+.option {
+    background: white;
+    border: none;
+    padding: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.option.selected {
+    background-color: #8526f9;
+}
